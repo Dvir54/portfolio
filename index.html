@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dvir Itshacov · Software Developer</title>
-<meta name="description" content="Dvir Itshacov, software developer and Computer Science student at Ben-Gurion University. Full-stack and AI/LLM projects.">
+<title>Dvir Itshacov · Backend &amp; AI Engineer</title>
+<meta name="description" content="Dvir Itshacov, backend and AI engineer and Computer Science student at Ben-Gurion University. Multi-agent systems, data pipelines and semantic search.">
 <meta name="theme-color" content="#0d1720">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,13 +27,13 @@
 <!-- Hero: name on the left, a route through the three projects on the right -->
 <section class="hero">
   <div class="hero-text">
-    <p class="status"><span class="dot" aria-hidden="true"></span>Open to Full-Stack and AI Engineering roles</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Open to Backend and AI Engineering roles</p>
     <h1>Dvir<br>Itshacov</h1>
-    <p class="role">Full-Stack &amp; AI Software Developer</p>
+    <p class="role">Backend &amp; AI Engineer</p>
     <p class="intro">
       Computer Science student at Ben-Gurion University, in my final semester.
-      I build end-to-end applications, from database design and APIs to the front end,
-      automated testing and production deployment.
+      I build backend systems and AI agents: APIs and data layers, multi-agent workflows,
+      data pipelines and semantic search, with the tests that keep them reliable.
     </p>
     <div class="actions">
       <a class="btn primary" href="mailto:dvir54693@gmail.com">Email me</a>
@@ -46,20 +46,20 @@
     <svg class="route-line" viewBox="0 0 400 520" preserveAspectRatio="none" aria-hidden="true">
       <path d="M60 30 C 320 60, 340 170, 200 230 S 40 370, 240 420 S 360 480, 330 500" />
     </svg>
-    <a class="stop s1" href="#ridematch">
+    <a class="stop s1" href="#doc-search">
       <span class="pin" aria-hidden="true"></span>
-      <span class="stop-name">RideMatch</span>
-      <span class="stop-desc">Ride-sharing platform · In production</span>
+      <span class="stop-name">Document Search</span>
+      <span class="stop-desc">Semantic search with vector embeddings</span>
     </a>
-    <a class="stop s2" href="#job-agent">
+    <a class="stop s2" href="#shuma-care">
       <span class="pin" aria-hidden="true"></span>
-      <span class="stop-name">Job Search Agent</span>
-      <span class="stop-desc">AI job matching &amp; CV tailoring</span>
+      <span class="stop-name">Shuma Care</span>
+      <span class="stop-desc">AI agents for property appraisal</span>
     </a>
-    <a class="stop s3" href="#crypto">
+    <a class="stop s3" href="#ibm-research">
       <span class="pin" aria-hidden="true"></span>
-      <span class="stop-name">AI Crypto Advisor</span>
-      <span class="stop-desc">Personalized market dashboard</span>
+      <span class="stop-name">IBM Research</span>
+      <span class="stop-desc">Vulnerability dataset for security LLMs</span>
     </a>
   </nav>
 </section>
@@ -68,17 +68,22 @@
   <h2 id="about-h">About me</h2>
   <div class="about-body">
     <p>
-      I enjoy building software, understanding how systems work, and turning
-      complex problems into practical solutions. I approach each project as a complete
-      product: a well-designed schema with migrations, a contract-first API, a responsive
-      front end, tests at every layer, and a production deployment.
+      I enjoy understanding how systems work and turning complex problems into reliable
+      software. My work centres on the backend and on AI: well-structured APIs and data
+      layers, multi-agent systems that coordinate LLMs and tools, and data pipelines that
+      prepare real-world data for AI models.
     </p>
     <p>
-      My recent work focuses on combining full-stack development with AI: LLM-powered
-      agents that handle judgment-based tasks, while the logic that must stay predictable
-      lives in deterministic, tested code. I'm self-driven and curious, comfortable
-      working independently and as part of a team, and I'm seeking a role where I can
-      deliver impact, learn from experienced engineers, and keep growing.
+      As a Software Developer Intern at IBM Research, I worked on a pipeline that links
+      real-world security vulnerabilities to the code that fixed them, building training
+      data for security-focused LLMs. As a Backend and AI Engineer at Shuma Care, I worked
+      on a multi-tenant platform where AI agents help real-estate appraisers produce
+      valuation reports.
+    </p>
+    <p>
+      I'm self-driven and curious, comfortable working independently and as part of a team,
+      and I'm seeking a Backend or AI Engineering role where I can deliver impact, learn from
+      experienced engineers, and keep growing.
     </p>
   </div>
 </section>
@@ -86,176 +91,223 @@
 <section id="projects" class="projects" aria-labelledby="projects-h">
   <h2 id="projects-h">Projects</h2>
 
-  <!-- RideMatch -->
-  <article class="project" id="ridematch" style="--accent: #f2b33d">
+  <!-- Semantic Document Search -->
+  <article class="project" id="doc-search" style="--accent: #6fd3ff">
     <header class="project-head">
-      <h3>RideMatch</h3>
-      <p class="tagline">A ride-sharing web app, live in production.</p>
+      <h3>Semantic Document Search</h3>
+      <p class="tagline">Semantic search over PDF and Word documents, built on vector embeddings.</p>
     </header>
-    <div class="stage stage-ride">
-      <svg class="map" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <g class="roads">
-          <path d="M-20 140 C 300 120, 520 260, 820 220 S 1150 120, 1220 160" />
-          <path d="M-20 430 C 260 470, 420 360, 700 400 S 1050 520, 1220 470" />
-          <path d="M240 -20 C 260 180, 180 380, 280 620" />
-          <path d="M900 -20 C 860 200, 980 380, 920 620" />
-          <path d="M560 -20 C 600 160, 520 300, 620 620" />
-        </g>
-        <path class="trip" d="M120 470 C 300 420, 380 300, 600 300 S 920 180, 1080 110" />
-        <circle class="trip-end" cx="120" cy="470" r="9" />
-        <circle class="trip-end" cx="1080" cy="110" r="9" />
-      </svg>
-      <figure class="browser b-ride">
-        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>app.ridematchapp.com</span></div>
-        <img src="img/rm-landing.jpg" width="800" height="500" loading="lazy" alt="RideMatch landing page: 'Someone is already driving your route'">
+    <div class="stage stage-search stage-flow">
+      <figure class="win term-search" role="img" aria-label="A search for 'login issue' returning ranked passages with similarity scores, and an unrelated query returning no results">
+        <div class="win-head" aria-hidden="true"><i></i><i></i><i></i><span>search.py</span></div>
+<pre aria-hidden="true"><span class="c">$</span> python search.py --query <span class="s">"login issue"</span>
+Top 5 results for "login issue":
+
+<span class="n">1.</span> score <span class="k">0.7441</span> | example.pdf  | paragraph
+   Login issues Most login issues are caused by a mistyped…
+<span class="n">2.</span> score <span class="k">0.7361</span> | example.docx | sentence
+   Customer Support Guide Login issues Most login issues…
+<span class="n">3.</span> score <span class="k">0.7359</span> | example.pdf  | sentence
+   Customer Support Guide Login issues Most login issues…
+<span class="n">4.</span> score <span class="k">0.7343</span> | example.docx | paragraph
+   Customer Support Guide Login issues Most login issues…
+
+<span class="c">$</span> python search.py --query <span class="s">"chocolate cake recipe"</span>
+No results found.</pre>
       </figure>
-      <figure class="phone p1"><img src="img/rm-search.jpg" width="420" height="909" loading="lazy" alt="Passenger search screen with pickup, destination, departure, seats and budget"></figure>
-      <figure class="phone p2"><img src="img/rm-ride.jpg" width="420" height="909" loading="lazy" alt="Driver's ride screen: Tel Aviv to Givat Shmuel, 2 of 3 seats free, 20 ILS a seat"></figure>
+      <figure class="win term-index" aria-hidden="true">
+        <div class="win-head"><i></i><i></i><i></i><span>index_documents.py</span></div>
+<pre>Indexed example.pdf
+  Strategy:      <span class="s">paragraph</span>
+  Chunks stored: <span class="n">8</span>
+  Elapsed:       <span class="n">1.22 s</span></pre>
+      </figure>
+      <figure class="card strat" aria-hidden="true">
+        <p class="g-title">Chunks per strategy</p>
+        <table>
+          <thead><tr><th></th><th>fixed</th><th>sentence</th><th>paragraph</th></tr></thead>
+          <tbody>
+            <tr><th>example.pdf</th><td>3</td><td>23</td><td>8</td></tr>
+            <tr><th>example.docx</th><td>3</td><td>23</td><td>7</td></tr>
+          </tbody>
+        </table>
+      </figure>
     </div>
     <div class="project-body">
       <div class="project-intro">
         <p>
-          Drivers publish routes they are already taking; passengers search and receive
-          ranked matches based on route and schedule fit. Drivers approve requests, both
-          parties rate each other after the trip, and an admin panel handles moderation.
+          Two command-line tools. The first extracts the text of a PDF or DOCX file, splits it
+          into chunks, embeds them with Google Gemini and stores them in PostgreSQL with pgvector.
+          The second embeds a query and returns the most relevant passages across every indexed
+          document, ranked by cosine similarity.
         </p>
         <div class="links">
-          <a class="btn primary" href="https://app.ridematchapp.com" target="_blank" rel="noopener">Open the live app</a>
-          <a class="btn" href="https://github.com/Dvir54/ridematch-platform" target="_blank" rel="noopener">View the code</a>
+          <a class="btn primary" href="https://github.com/Dvir54/document-Indexing-and-retrieval" target="_blank" rel="noopener">View the code</a>
         </div>
       </div>
       <div class="project-detail">
         <ul class="points">
-          <li>Contract-first: an OpenAPI spec drives the backend and the generated front-end types.</li>
-          <li>Tested at every layer with pytest, Vitest, Playwright end-to-end and Schemathesis fuzzing.</li>
-          <li>Deployed on Render with a Neon PostgreSQL database.</li>
+          <li>Three chunking strategies: fixed windows with overlap, sentence and paragraph, with long chunks split so no text is lost.</li>
+          <li>Content hashing skips documents that are already indexed, and a similarity threshold returns no results rather than weak matches.</li>
+          <li>Organized by feature (indexing, retrieval, shared), with 18 unit tests that run without a network or database.</li>
         </ul>
         <ul class="chips" aria-label="Technologies">
-          <li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Redis</li><li>React</li><li>TypeScript</li><li>TanStack Query</li><li>Tailwind</li><li>Clerk</li><li>Mapbox</li>
+          <li>Python</li><li>PostgreSQL</li><li>pgvector</li><li>Gemini Embeddings</li><li>Docker</li><li>pytest</li>
         </ul>
       </div>
     </div>
   </article>
 
-  <!-- Job Search Agent -->
-  <article class="project" id="job-agent" style="--accent: #7fd6c2">
+  <!-- Shuma Care -->
+  <article class="project" id="shuma-care" style="--accent: #ff9e80">
     <header class="project-head">
-      <h3>Job Search Agent</h3>
-      <p class="tagline">An AI agent that finds relevant junior roles in Israel and generates a tailored CV for each strong match.</p>
+      <p class="org">Shuma Care · Backend &amp; AI Engineer</p>
+      <h3>Shuma Care</h3>
+      <p class="tagline">A multi-tenant platform where AI agents help real-estate appraisers produce valuation reports.</p>
     </header>
-    <div class="stage stage-agent">
-      <ol class="pipeline" aria-label="How the agent works">
-        <li>Collect LinkedIn postings</li>
-        <li>Filter and deduplicate</li>
-        <li class="ai">Claude scores the fit</li>
-        <li class="ai">Tailor the CV in Canva</li>
-        <li>Send the daily email</li>
-      </ol>
-      <figure class="mail">
-        <div class="mail-head" aria-hidden="true">
-          <i></i><i></i><i></i>
-          <span class="mail-subject">Your job matches for today</span>
-        </div>
-        <div class="mail-meta" aria-hidden="true">
-          <span class="avatar">JA</span>
-          <span><strong>Job Search Agent</strong><br><small>Every morning, 08:00</small></span>
-        </div>
-        <div class="matches" role="img" aria-label="Two matches from a real daily email, each with a fit score, the reasoning, and links to apply and to the tailored CV">
-          <div class="m">
-            <p class="m-title"><strong>Software Developer, AI &amp; HR Automation</strong> <span>Check Point Software</span> <b>fit 88</b></p>
-            <p class="m-why">Qualifications cap the role at two years of experience and centre on web applications, LLM/agent work and API integrations, all evidenced by the candidate's React/TypeScript project and MCP and Claude Agent SDK work.</p>
-            <p class="m-links"><u>Apply</u> <u>View CV in Canva</u> <code>jobs pdf 4452599968</code></p>
+    <div class="stage stage-shuma stage-flow">
+      <figure class="browser b-shuma" role="img" aria-label="Illustration of the appraisal workspace: the appraiser asks the agent to start, specialized agents report their progress, and the agent asks for a missing document">
+        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>Shuma Care · Appraisals</span></div>
+        <div class="app" aria-hidden="true">
+          <div class="app-top">
+            <p><strong>Herzl St 1, Tel Aviv</strong><small>Block 7241 · Parcel 68 · Apartment valuation</small></p>
+            <span class="pill">Collecting data</span>
           </div>
-          <div class="m">
-            <p class="m-title"><strong>AI Engineer / Full Stack Developer, LLM &amp; RAG</strong> <span>recruitricks</span> <b>fit 84</b></p>
-            <p class="m-why">The must-haves centre on strong Python/React plus hands-on LLM API and prompt work; RAG is listed only as an advantage and is learnable on the job.</p>
-            <p class="m-links"><u>Apply</u> <u>View CV in Canva</u> <code>jobs pdf 4454746761</code></p>
-          </div>
+          <p class="bubble user">The land registry extract is uploaded. Please start the valuation.</p>
+          <ul class="agents-run">
+            <li class="done"><b>legal-digest</b><span>Ownership rights reviewed</span></li>
+            <li class="done"><b>planning-collect</b><span>4 zoning plans found</span></li>
+            <li class="done"><b>environs-collect</b><span>Neighbourhood mapped</span></li>
+            <li class="run"><b>deals-collect</b><span>Comparable sales</span></li>
+            <li class="run"><b>listings-collect</b><span>Active listings nearby</span></li>
+          </ul>
+          <p class="bubble agent">Legal and planning sections are drafted. Two comparable sales are missing floor areas. Can you upload the building permit?</p>
         </div>
-        <p class="mail-foot" aria-hidden="true">Scanned 65 postings in the last 24h, 9 judged, 4 matched</p>
       </figure>
-      <div class="fit" aria-hidden="true"><span>fit</span><strong>88</strong></div>
+      <figure class="card report" aria-hidden="true">
+        <p class="r-title">Real Estate Appraisal</p>
+        <p class="r-sub">Herzl St 1, Tel Aviv</p>
+        <p class="r-h">1. Property description</p><i></i><i></i><i class="short"></i>
+        <p class="r-h">2. Legal rights</p><i></i><i class="short"></i>
+        <p class="r-h">3. Planning status</p><i></i><i></i><i class="short"></i>
+        <p class="r-h">4. Market analysis</p><i></i><i class="short"></i>
+      </figure>
+      <div class="fit fit-shuma" aria-hidden="true"><span>agents</span><strong>18</strong></div>
     </div>
     <div class="project-body">
       <div class="project-intro">
         <p>
-          Every morning it collects new LinkedIn postings, deduplicates them, has Claude score
-          each one against my CV with written reasoning, generates a tailored CV for strong
-          matches, and emails me the results. Applications are always submitted manually, so a person makes the final decision.
+          Shuma Care is a SaaS platform for real-estate appraisal offices. A multi-agent system,
+          made up of a communicator, an orchestrator and 18 specialized subagents, collects data
+          from Israeli government and market sources, analyzes it, and drafts the valuation report
+          from the office's own template, while the appraiser follows the work and guides it
+          through chat.
         </p>
         <div class="links">
-          <a class="btn primary" href="https://github.com/Dvir54/JobSearchAgentSystem" target="_blank" rel="noopener">View the code</a>
+          <span class="private">Private repository</span>
         </div>
       </div>
       <div class="project-detail">
         <ul class="points">
-          <li>LLM for judgment, deterministic code for enforcement: filtering, dedup and persistence stay in tested Python.</li>
-          <li>Guards run as hooks on the agent's tool calls and reject a CV that claims a skill the base CV doesn't support.</li>
-          <li>Runs on a daily schedule and always sends a report, even when a run fails.</li>
+          <li>Agents built with Pydantic AI and orchestrated with Pydantic Graph gather land-registry rights, zoning plans, past transactions, listings and neighbourhood data, then write each report section and review it for quality.</li>
+          <li>A WebSocket protocol streams every agent's progress, tool calls and questions to the app in real time.</li>
+          <li>Organization-scoped data access, invitation-only sign-in and usage limits for each subscription tier.</li>
         </ul>
         <ul class="chips" aria-label="Technologies">
-          <li>Python</li><li>Claude Agent SDK</li><li>MCP</li><li>Canva</li><li>PostgreSQL</li><li>Docker</li><li>pytest</li>
+          <li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>React</li><li>TypeScript</li><li>Pydantic AI</li><li>Pydantic Graph</li><li>WebSockets</li><li>Clerk</li><li>Docker</li>
         </ul>
       </div>
     </div>
   </article>
 
-  <!-- AI Crypto Advisor -->
-  <article class="project" id="crypto" style="--accent: #a99bff">
+  <!-- IBM Research: CVE dataset pipeline -->
+  <article class="project" id="ibm-research" style="--accent: #78a9ff">
     <header class="project-head">
-      <h3>AI Crypto Advisor</h3>
-      <p class="tagline">A personalized crypto dashboard with AI-generated market insights.</p>
+      <p class="org">IBM Research · Software Developer Intern</p>
+      <h3>Vulnerability Dataset Pipeline</h3>
+      <p class="tagline">A data pipeline that links real-world security vulnerabilities to the code that fixed them.</p>
     </header>
-    <div class="stage stage-crypto">
-      <figure class="browser b-crypto">
-        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>crypto-advisor-plum.vercel.app</span></div>
-        <img src="img/ca-dashboard.jpg" width="800" height="760" loading="lazy" alt="Crypto Advisor dashboard: live Bitcoin, Ethereum and Solana prices with daily change, and like and dislike buttons">
+    <div class="stage stage-cve">
+      <figure class="record" role="img" aria-label="One dataset record, explained: CVE-2022-36551, a server-side request forgery in Label Studio; pull request 2840 that fixed it; the vulnerable function load_tasks before the fix; and the chain of callers from the import API endpoint to that function">
+        <p class="rec-title" aria-hidden="true">One record in the dataset</p>
+        <ol class="rec-row" aria-hidden="true">
+          <li class="rec">
+            <p class="rec-step"><b>1</b> The vulnerability</p>
+            <p class="rec-name">CVE-2022-36551</p>
+            <p class="rec-tags"><span>SSRF</span><span>CWE-918</span><span>CVSS 6.5</span></p>
+            <p class="rec-text">In Label Studio up to 1.5.0, a signed-in user could import a <code>file://</code> URL and read local files on the server.</p>
+          </li>
+          <li class="rec">
+            <p class="rec-step"><b>2</b> The fix</p>
+            <p class="rec-name">Pull request #2840</p>
+            <p class="rec-tags"><span>label-studio</span><span class="ok">merged</span></p>
+            <p class="rec-text">Adds validation that blocks <code>file://</code> URLs on import, plus tests. The dataset keeps the review discussion and every changed file before and after.</p>
+          </li>
+          <li class="rec">
+            <p class="rec-step"><b>3</b> The vulnerable function</p>
+            <div class="rec-code">
+              <p class="rec-file">data_import/uploader.py</p>
+              <p><span class="kw">def</span> <span class="fn">load_tasks</span>(request, project):</p>
+              <i></i><i class="hot"></i><i></i><i class="short"></i>
+            </div>
+            <p class="rec-text">Its source as it was before the fix: the exact code a model should learn to flag.</p>
+          </li>
+          <li class="rec">
+            <p class="rec-step"><b>4</b> How it is reached</p>
+            <div class="chain">
+              <span>POST /import</span>
+              <span>ImportAPI.create</span>
+              <span class="vuln">load_tasks</span>
+            </div>
+            <p class="rec-text">The call graph traces callers back from the flaw, so a model can see how input reaches it.</p>
+          </li>
+        </ol>
+        <p class="rec-foot" aria-hidden="true">Every CVE with a fixing pull request becomes a record like this one, stored as JSONL for fine-tuning security-focused LLMs</p>
       </figure>
-      <figure class="card ca-insight"><img src="img/ca-insight.jpg" width="734" height="466" loading="lazy" alt="AI Insight card with advice written for a long-term holder of BTC, ETH and SOL"></figure>
-      <figure class="card ca-onboard"><img src="img/ca-onboarding.jpg" width="750" height="550" loading="lazy" alt="Onboarding step 1 of 3: choosing crypto assets, with Bitcoin, Ethereum and Solana selected"></figure>
     </div>
     <div class="project-body">
       <div class="project-intro">
         <p>
-          New users take a short onboarding quiz about the coins they follow, their investor
-          type and the content they want. The dashboard then combines live prices, market
-          news and an AI-written analysis tailored to those answers, and likes and dislikes
-          on each item shape what comes next.
+          Large language models still struggle to find vulnerabilities in large codebases.
+          This pipeline builds the training data to close that gap: it collects CVEs from the
+          NVD API, finds the GitHub pull requests that fixed them, and extracts each patch's
+          vulnerable functions together with the call graph that reaches them, producing a
+          dataset for fine-tuning security-focused LLMs.
         </p>
         <div class="links">
-          <a class="btn primary" href="https://crypto-advisor-plum.vercel.app" target="_blank" rel="noopener">Open the live app</a>
-          <a class="btn" href="https://github.com/Dvir54/crypto-advisor" target="_blank" rel="noopener">View the code</a>
+          <span class="private">Private repository</span>
         </div>
       </div>
       <div class="project-detail">
         <ul class="points">
-          <li>JWT authentication with bcrypt-hashed passwords.</li>
-          <li>Live data from CoinGecko and CryptoPanic; insights generated through OpenRouter.</li>
-          <li>Frontend on Vercel, API and database on Railway.</li>
+          <li>Two static-analysis backends locate the vulnerable function and trace its callers across 10+ languages: Tree-sitter for speed, CodeQL for precision.</li>
+          <li>Both analyzers are exposed as MCP servers, so AI coding agents can query functions and call graphs directly.</li>
+          <li>Parallel collection with retry on API rate limits, ripgrep pre-filtering and per-repository caching keep large runs fast; unit tests run in CI.</li>
         </ul>
         <ul class="chips" aria-label="Technologies">
-          <li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>React 19</li><li>TypeScript</li><li>Vite</li><li>OpenRouter</li>
+          <li>Python</li><li>CodeQL</li><li>Tree-sitter</li><li>MCP</li><li>NVD API</li><li>GitHub API</li><li>pytest</li><li>GitHub Actions</li>
         </ul>
       </div>
     </div>
   </article>
+
 </section>
 
 <section id="skills" class="skills" aria-labelledby="skills-h">
   <h2 id="skills-h">Skills</h2>
   <dl class="skill-grid">
     <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, SQL, C++, Java</dd></div>
-    <div><dt>Backend</dt><dd>FastAPI, SQLAlchemy, Alembic, Pydantic, REST and OpenAPI, JWT</dd></div>
+    <div><dt>Backend</dt><dd>FastAPI, SQLAlchemy, Alembic, Pydantic, REST and OpenAPI, WebSockets, JWT</dd></div>
     <div><dt>Frontend</dt><dd>React, Vite, React Router, TanStack Query, Tailwind CSS</dd></div>
-    <div><dt>AI and agents</dt><dd>Claude Agent SDK, MCP, Claude Code, prompt design, LLM APIs</dd></div>
-    <div><dt>Data and infra</dt><dd>PostgreSQL, Redis, Docker, Render, Neon, Vercel, Railway</dd></div>
-    <div><dt>Testing</dt><dd>pytest, Vitest, Playwright, Schemathesis</dd></div>
+    <div><dt>AI and agents</dt><dd>Pydantic AI, Pydantic Graph, Claude Agent SDK, MCP, multi-agent systems, embeddings and semantic search, prompt design, LLM APIs</dd></div>
+    <div><dt>Data and infra</dt><dd>PostgreSQL, pgvector, Redis, Docker, GitHub Actions, Render, Neon, Vercel, Railway</dd></div>
+    <div><dt>Testing and analysis</dt><dd>pytest, Vitest, Playwright, Schemathesis, CodeQL, Tree-sitter</dd></div>
   </dl>
 </section>
 
 <section id="contact" class="contact" aria-labelledby="contact-h">
   <h2 id="contact-h">Let's talk</h2>
-  <p>Open to junior Software Engineering roles in Full-Stack and AI development.</p>
+  <p>Open to junior Backend and AI Engineering roles.</p>
   <a class="email" href="mailto:dvir54693@gmail.com">dvir54693@gmail.com</a>
   <div class="links">
     <a href="https://www.linkedin.com/in/dvir-itshacov-154050353/" target="_blank" rel="noopener">LinkedIn</a>
